@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HaberAI</string>
+    <string name="ai_firebase_notice">Yapay zeka özetleme özellikleri için Firebase bağlantısı gereklidir. Şu anda örnek özet yanıtları gösterilmektedir.</string>
+    <string name="nav_feed">Akış</string>
+    <string name="nav_bulletins">Bültenler</string>
+    <string name="nav_admin">Yönetim</string>
+    <string name="nav_profile">Üyelik</string>
+    <string name="cd_notifications">Bildirimler</string>
+    <string name="cd_scan_now">Ajansları Tara</string>
+    <string name="cd_hero_banner">HaberAI editoryal haber merkezi görseli</string>
+    <string name="cd_bulletin_cover">HaberAI günlük bülten kapak illüstrasyonu</string>
+    <string name="cd_bookmark">Haberi kaydet</string>
+    <string name="cd_share">Paylaş</string>
+    <string name="cd_back">Geri</string>
+</resources>

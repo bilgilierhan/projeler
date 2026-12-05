@@ -1,0 +1,6 @@
+{
+  "name": "HaberAI",
+  "description": "Türkiye ulusal haber ajanslarını tarayarak eğitim, teknoloji ve yapay zeka haberlerini filtreleyen, özetleyen, bülten ve anlık bildirim sunan yapay zeka platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
